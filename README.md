@@ -55,4 +55,4 @@ git add .
 git commit -m "Add student feature"
 git push -u origin feature/add-student
 ```
-Ask a teammate to review the Pull Request, then merge it into `main`. If two people change the same line, Git shows a conflict: open the file, keep the correct lines, delete the `<<<<<<<`, `=======`, `>>>>>>>` markers, then `git add` and `git commit`.
+Request a teammate to review the Pull Request, then merge it into `main`. If two people change the same line, Git shows a conflict: open the file, keep the correct lines, delete the `<<<<<<<`, `=======`, `>>>>>>>` markers, then `git add` and `git commit`.
